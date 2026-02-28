@@ -8,7 +8,7 @@ import org.springframework.web.client.RestTemplate;
 @RequiredArgsConstructor
 public class RestTemplateClient {
 
-    private  static final String providerUrl="http://localhost:8081";
+    private  static final String providerUrl="http://producer";
 
     private final RestTemplate restTemplate;
 
